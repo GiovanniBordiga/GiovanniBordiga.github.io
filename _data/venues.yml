@@ -36,6 +36,10 @@
   url: https://journals.aps.org/prl/
   color: "#055762"
 
+"PhysRevAppl":
+  url: https://journals.aps.org/prapplied/
+  color: "#008e6e"
+
 "arXiv":
   url: https://arxiv.org/
   color: "#b31b1b"
