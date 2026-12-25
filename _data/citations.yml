@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-22'
+  last_updated: '2026-12-25'
 papers:
   RR1ZhI0AAAAJ:0EnyYjriUFMC:
     citations: 52
@@ -12,6 +12,10 @@ papers:
   RR1ZhI0AAAAJ:3fE2CSJIrl8C:
     citations: 9
     title: Nonlinear mechanical metamaterial cloaks
+    year: '2026'
+  RR1ZhI0AAAAJ:4TOpqqG69KYC:
+    citations: 0
+    title: Mechanical metamaterials enable analog reprogrammable robotic navigation
     year: '2026'
   RR1ZhI0AAAAJ:5nxA0vEk-isC:
     citations: 0
@@ -42,7 +46,7 @@ papers:
     title: Arbitrary mechanical memory encoding via nonlinear waves in bistable metamaterials
     year: '2026'
   RR1ZhI0AAAAJ:Se3iqnhoufwC:
-    citations: 117
+    citations: 118
     title: Automated discovery of reprogrammable nonlinear dynamic metamaterials
     year: '2024'
   RR1ZhI0AAAAJ:Tyk-4Ss8FVUC:
