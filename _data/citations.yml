@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-28'
+  last_updated: '2027-01-01'
 papers:
   RR1ZhI0AAAAJ:0EnyYjriUFMC:
     citations: 52
@@ -46,7 +46,7 @@ papers:
     title: Arbitrary mechanical memory encoding via nonlinear waves in bistable metamaterials
     year: '2026'
   RR1ZhI0AAAAJ:Se3iqnhoufwC:
-    citations: 119
+    citations: 120
     title: Automated discovery of reprogrammable nonlinear dynamic metamaterials
     year: '2024'
   RR1ZhI0AAAAJ:Tyk-4Ss8FVUC:
@@ -102,7 +102,7 @@ papers:
     title: Conformal symmetry & elastodynamics of dilational metamaterials
     year: '2024'
   RR1ZhI0AAAAJ:u-x6o8ySG0sC:
-    citations: 50
+    citations: 51
     title: 'Free and forced wave propagation in a Rayleigh-beam grid: flat bands, Dirac cones, and vibration localization vs isotropization'
     year: '2019'
   RR1ZhI0AAAAJ:u5HHmVD_uO8C:
